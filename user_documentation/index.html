@@ -96,6 +96,7 @@
     <symbol id="l-network" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="16" y="16" width="6" height="6" rx="1"/><rect x="2" y="16" width="6" height="6" rx="1"/><rect x="9" y="2" width="6" height="6" rx="1"/><path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3"/><path d="M12 12V8"/></symbol>
     <symbol id="l-scan-barcode" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7V5a2 2 0 0 1 2-2h2"/><path d="M17 3h2a2 2 0 0 1 2 2v2"/><path d="M21 17v2a2 2 0 0 1-2 2h-2"/><path d="M7 21H5a2 2 0 0 1-2-2v-2"/><path d="M8 7v10"/><path d="M12 7v10"/><path d="M17 7v10"/></symbol>
     <symbol id="l-database-zap" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5V19A9 3 0 0 0 15 21.84"/><path d="M21 5V8"/><path d="M21 12L18 17H22L19 22"/><path d="M3 12A9 3 0 0 0 14.59 14.87"/></symbol>
+    <symbol id="l-smartphone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="20" x="5" y="2" rx="2" ry="2"/><path d="M12 18h.01"/></symbol>
     <symbol id="l-server-cog" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m10.852 14.772-.383.923"/><path d="M13.148 14.772a3 3 0 1 0-2.296-5.544l-.383-.923"/><path d="m13.148 9.228.383-.923"/><path d="m13.53 15.696-.382-.924a3 3 0 1 1-2.296-5.544"/><path d="m14.772 10.852.923-.383"/><path d="m14.772 13.148.923.383"/><path d="M4.5 10H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-.5"/><path d="M4.5 14H4a2 2 0 0 0-2 2v4a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-4a2 2 0 0 0-2-2h-.5"/><path d="M6 18h.01"/><path d="M6 6h.01"/><path d="m9.228 10.852-.923-.383"/><path d="m9.228 13.148-.923.383"/></symbol>
     <symbol id="i-add-circle-outline" viewBox="0 0 24 24"><path d="M13 7h-2v4H7v2h4v4h2v-4h4v-2h-4zm-1-5C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2m0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8"/></symbol>
     <symbol id="i-arrow-back" viewBox="0 0 24 24"><path d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20z"/></symbol>
@@ -204,11 +205,12 @@
         <a class="nav" href="#set-hl7"><span class="n">25</span>HL7 Integration</a>
         <a class="nav" href="#set-dicom-nodes"><span class="n">26</span>DICOM Nodes</a>
         <a class="nav" href="#set-barcode"><span class="n">27</span>Barcode Rules</a>
-        <a class="nav" href="#set-system"><span class="n">28</span>System Settings · Cache</a>
+        <a class="nav" href="#set-mobile-devices"><span class="n">28</span>Mobile Devices</a>
+        <a class="nav" href="#set-system"><span class="n">29</span>System Settings · Cache</a>
       </div>
       <div class="nav-group">
         <p>ช่วยเหลือ</p>
-        <a class="nav" href="#faq"><span class="n">29</span>คำถามที่พบบ่อย</a>
+        <a class="nav" href="#faq"><span class="n">30</span>คำถามที่พบบ่อย</a>
       </div>
     </nav>
     <div class="scrim"></div>
@@ -1188,6 +1190,7 @@
         <h1>อัปโหลดจากมือถือ</h1>
         <p class="lead">ถ่ายรูป (แผล ฟิล์ม เอกสาร) ด้วยมือถือเข้าระบบโดยตรง 2 วิธี: สแกน QR จากหน้าจอคอมพิวเตอร์ หรือ Login บนมือถือแล้วสแกน barcode ผู้ป่วย</p>
         <div class="meta"><span><b>สิทธิ์</b> <span class="perm" title="mobile_upload">Studies › Upload from Mobile (QR)</span> (ปิดเป็นค่าเริ่มต้น)</span></div>
+        <div class="note"><p>ถ้าหน้ามือถือขึ้น “เครื่องนี้ยังไม่ได้ลงทะเบียน…” ให้ทำตาม <a href="#mobile-device">ลงทะเบียนเครื่อง</a> ก่อน</p></div>
 
         <h2 id="mobile-qr">วิธีที่ 1 — QR จากหน้าจอคอมพิวเตอร์</h2>
         <figure class="narrow">
@@ -1242,6 +1245,33 @@
         <ul>
           <li>ชนิด barcode ที่อ่านโดยค่าเริ่มต้น: Code128, Code39, QR, DataMatrix, PDF417 · ตัวเลขล้วนถือเป็น HN หรือ AN (เลข accession ต้องมี prefix ตาม Barcode Rules เช่น <code>ACC…</code>)</li>
           <li>ไม่แน่ใจว่ารูปเป็นของการตรวจไหน → เลือกระดับผู้ป่วย แล้วผูกการตรวจทีหลังได้</li>
+        </ul>
+
+        <h2 id="mobile-device">ลงทะเบียนเครื่อง (เมื่อโรงพยาบาลจำกัดเครื่อง)</h2>
+        <p>ผู้ดูแลกำหนดให้อัปโหลดจากมือถือได้เฉพาะมือถือ / แท็บเล็ตที่อนุมัติแล้ว (ค่าเริ่มต้น<b>ไม่จำกัด</b>) — เมื่อเปิดการตรวจ เครื่องที่ยังไม่อนุมัติจะไม่เห็นข้อมูลผู้ป่วยทั้งทาง QR และหน้าสแกน ส่วนหน้าอื่นของ Vantyx และ Viewer ใช้ได้ตามปกติ</p>
+        <ol class="steps">
+          <li>เปิดหน้าอัปโหลดบนเครื่องนั้น (สแกน QR หรือ Login แล้วเข้าหน้าสแกน) → ใส่ <b>ชื่อเครื่อง</b> ที่ผู้ดูแลรู้จัก เช่น “iPad ห้อง ER 1” → กด <b class="ui">ขอลงทะเบียน</b></li>
+          <li>เครื่องแสดง <b>รหัสคำขอ</b> 6 ตัว — แจ้งผู้ดูแลระบบ</li>
+          <li>ผู้ดูแล<a href="#set-mobile-devices">อนุมัติใน Settings › Mobile Devices</a></li>
+          <li>บนเครื่องกด <b class="ui">ตรวจอีกครั้ง</b> → ใช้งานต่อได้ ถ้า QR เดิมหมดอายุแล้วให้สร้างใหม่จากคอมพิวเตอร์</li>
+        </ol>
+        <div class="phones">
+          <figure class="phone">
+            <img src="img/m-device-register.webp" alt="หน้าขอลงทะเบียนเครื่องบนมือถือ" loading="lazy" />
+            <figcaption>เครื่องที่ยังไม่ลงทะเบียน — ตั้งชื่อแล้วขอลงทะเบียน</figcaption>
+          </figure>
+          <figure class="phone">
+            <img src="img/m-device-pending.webp" alt="หน้ารออนุมัติพร้อมรหัสคำขอ" loading="lazy" />
+            <figcaption>รออนุมัติ — รหัสคำขอให้ผู้ดูแลเทียบ</figcaption>
+          </figure>
+          <figure class="phone">
+            <img src="img/m-device-revoked.webp" alt="หน้าเครื่องถูกถอนสิทธิ์" loading="lazy" />
+            <figcaption>เครื่องถูกถอนสิทธิ์ — ติดต่อผู้ดูแลระบบ</figcaption>
+          </figure>
+        </div>
+        <ul>
+          <li>ขณะที่ยังไม่เปิดการจำกัด ท้ายหน้าอัปโหลดมีลิงก์ <b>ลงทะเบียนเครื่องนี้</b> สำหรับลงทะเบียนล่วงหน้า · เครื่องที่ลงทะเบียนแล้วแสดงชื่อและสถานะท้ายหน้า</li>
+          <li>การลงทะเบียนจำไว้ใน<b>เบราว์เซอร์</b>นั้น — เปลี่ยนเบราว์เซอร์, เปิดในเบราว์เซอร์ของแอปอื่น (เช่น LINE), ใช้โหมดส่วนตัว หรือล้างข้อมูลเว็บไซต์ ต้องลงทะเบียนใหม่ · ลงทะเบียนด้วยเบราว์เซอร์เดียวกับที่กล้องเปิดเมื่อสแกน QR</li>
         </ul>
 
         <h2 id="mobile-tips">ข้อควรรู้</h2>
@@ -1413,6 +1443,7 @@
             <tr><td><a href="#set-hl7"><svg class="ic" aria-hidden="true"><use href="#l-cable"/></svg> HL7 Integration</a></td><td>เชื่อมต่อ HIS ผ่าน HL7</td><td><span class="perm" title="settings_hl7">Settings › HL7</span></td></tr>
             <tr><td><a href="#set-dicom-nodes"><svg class="ic" aria-hidden="true"><use href="#l-network"/></svg> DICOM Nodes</a></td><td>เครื่องตรวจ / PACS ที่อนุญาตให้ส่งภาพ</td><td><span class="perm" title="settings_dicom_node">Settings › DICOM Nodes</span></td></tr>
             <tr><td><a href="#set-barcode"><svg class="ic" aria-hidden="true"><use href="#l-scan-barcode"/></svg> Barcode Rules</a></td><td>กติกาแปลง barcode / ชื่อไฟล์เป็น HN / AN / accession</td><td><span class="perm" title="settings_barcode_rules">Settings › Barcode Rules</span></td></tr>
+            <tr><td><a href="#set-mobile-devices"><svg class="ic" aria-hidden="true"><use href="#l-smartphone"/></svg> Mobile Devices</a></td><td>มือถือ / แท็บเล็ตที่ใช้อัปโหลดจากมือถือได้</td><td><span class="perm" title="settings_mobile_devices">Settings › Mobile Devices</span></td></tr>
             <tr><td><a href="#set-system-cache"><svg class="ic" aria-hidden="true"><use href="#l-database-zap"/></svg> Cache</a></td><td>ดูและล้างแคช</td><td><span class="perm" title="settings_system">Settings › System Settings</span></td></tr>
             <tr><td><a href="#set-system"><svg class="ic" aria-hidden="true"><use href="#l-server-cog"/></svg> System Settings</a></td><td>ค่าปรับแต่งระบบ (มีผลทันที)</td><td><span class="perm" title="settings_system">Settings › System Settings</span></td></tr>
           </table>
@@ -1898,6 +1929,49 @@
       </section>
 
       <!-- ================================================================ 28 -->
+      <section class="page" id="set-mobile-devices">
+        <p class="crumb">ตั้งค่าระบบ</p>
+        <h1>Mobile Devices</h1>
+        <p class="lead">อนุมัติ / ถอนมือถือและแท็บเล็ตที่ใช้ <a href="#mobile">อัปโหลดจากมือถือ</a> ได้ — จำกัดเฉพาะการอัปโหลดจากมือถือ ไม่จำกัดหน้าอื่น</p>
+        <div class="meta"><span><b>เมนู</b> <svg class="ic" aria-hidden="true"><use href="#i-settings"/></svg> Settings › <svg class="ic" aria-hidden="true"><use href="#l-smartphone"/></svg> Mobile Devices</span><span><b>สิทธิ์</b> <span class="perm" title="settings_mobile_devices">Settings › Mobile Devices</span> (ปิดเป็นค่าเริ่มต้น)</span></div>
+        <figure>
+          <img src="img/settings-mobile-devices.webp" alt="หน้า Mobile Devices" loading="lazy" />
+          <figcaption>หน้า Mobile Devices — คำขอที่รออนุมัติอยู่บนสุด แถบด้านบนบอกว่าการตรวจเปิดหรือปิดอยู่</figcaption>
+        </figure>
+
+        <h2 id="set-mobile-devices-start">เริ่มใช้การจำกัดเครื่อง</h2>
+        <ol class="steps">
+          <li>เปิดสิทธิ์ <span class="perm" title="settings_mobile_devices">Settings › Mobile Devices</span> ให้กลุ่มผู้ดูแลที่ <a href="#set-users-permission">Users &amp; Roles</a> แล้ว Logout / Login ใหม่</li>
+          <li>ให้ทุกเครื่องที่จะใช้<a href="#mobile-device">ขอลงทะเบียน</a> (ทำได้ขณะที่ยังไม่เปิดการจำกัด)</li>
+          <li>หน้านี้: เทียบ <b>รหัสคำขอ</b> และชื่อกับหน้าจอของเครื่องจริง แล้วกด <svg class="ic" aria-hidden="true"><use href="#i-check-circle"/></svg> อนุมัติ</li>
+          <li>เมื่อครบทุกเครื่อง เปิด <code>NON_DICOM_MOBILE_REQUIRE_REGISTERED_DEVICE</code> ใน <a href="#set-system-mobile">System Settings</a></li>
+        </ol>
+        <div class="warn"><p>อนุมัติเครื่องให้ครบ<b>ก่อน</b>เปิดการจำกัด — เปิดแล้วมีผลทันที เครื่องที่ยังไม่อนุมัติจะอัปโหลดต่อไม่ได้ · อนุมัติเฉพาะคำขอที่รหัสตรงกับเครื่องที่อยู่ตรงหน้า</p></div>
+
+        <h2 id="set-mobile-devices-actions">คอลัมน์และปุ่ม</h2>
+        <p>คอลัมน์: ชื่อเครื่อง, รหัสคำขอ, สถานะ, Browser, IP ตอนขอ, ขอเมื่อ, ผู้อนุมัติ / ถอน, ใช้ล่าสุด</p>
+        <div class="tbl">
+          <table>
+            <tr><th>ปุ่ม</th><th>ผล</th></tr>
+            <tr><td><svg class="ic" aria-hidden="true"><use href="#i-check-circle"/></svg> อนุมัติ</td><td>เครื่องใช้อัปโหลดได้ (รวมเครื่องที่เคยถอนไว้)</td></tr>
+            <tr><td><svg class="ic" aria-hidden="true"><use href="#i-block"/></svg> ถอนสิทธิ์</td><td>มีผลทันที การอัปโหลดที่เปิดค้างอยู่ส่งต่อไม่ได้ · เครื่องที่ถูกถอนขอใหม่เองไม่ได้</td></tr>
+            <tr><td><svg class="ic" aria-hidden="true"><use href="#i-edit"/></svg> แก้ชื่อ</td><td>เปลี่ยนชื่อเครื่อง</td></tr>
+            <tr><td><svg class="ic c-err" aria-hidden="true"><use href="#i-delete"/></svg> ลบ</td><td>ลบออกจากรายการ — เครื่องนั้นต้องขอลงทะเบียนใหม่</td></tr>
+          </table>
+        </div>
+
+        <h2 id="set-mobile-devices-notes">ข้อควรรู้</h2>
+        <ul>
+          <li>คำขอที่รออนุมัติเกิน 7 วันจะถูกลบเมื่อมีคำขอใหม่ · มีคำขอค้างได้ไม่เกิน 50 รายการ</li>
+          <li>เครื่องที่อนุมัติแล้วใช้ได้จนกว่าจะถอนหรือลบ (ถ้าไม่ได้ใช้เลยนานเกิน 400 วันต้องลงทะเบียนใหม่)</li>
+          <li>เครื่องหาย / เลิกใช้ → กดถอนสิทธิ์ทันที</li>
+          <li>แนะนำให้ใช้เว็บแบบ <b>https</b> — บน http ผู้ที่ดักข้อมูลในเครือข่ายอาจคัดลอกข้อมูลประจำเครื่องไปใช้ได้</li>
+          <li>จำกัดเฉพาะหน้าอัปโหลดมือถือ — ผู้ใช้ที่ Login เปิดหน้าเว็บปกติบนมือถือยังอัปโหลดไฟล์ได้ตามสิทธิ์เดิม</li>
+          <li><a href="#audit">Audit Logs</a> บันทึกคำขอ อนุมัติ ถอน ลบ การปฏิเสธ (<code>MOBILE_DEVICE_*</code>) และชื่อเครื่องของไฟล์ที่อัปโหลด</li>
+        </ul>
+      </section>
+
+      <!-- ================================================================ 29 -->
       <section class="page" id="set-system">
         <p class="crumb">ตั้งค่าระบบ</p>
         <h1>System Settings · Cache</h1>
@@ -1927,10 +2001,25 @@
             <tr><td>Email</td><td>อีเมลผู้ส่ง และอีเมลรับการแจ้งเตือน</td></tr>
             <tr><td>Monitoring</td><td>เกณฑ์แจ้งเตือนพื้นที่ดิสก์ (ALERT / CRITICAL %), การตรวจสอบภาพที่ตกหล่น, การทดสอบกู้คืนข้อมูลสำรอง</td></tr>
             <tr><td>HL7</td><td>ชื่อระบบของเราในข้อความตอบกลับ (<code>HL7_RECEIVING_APP</code> / <code>_FACILITY</code> = MSH-3/4 ของ ACK และ ORU), source system, IP ที่อนุญาตให้ส่ง HL7, การรับ admission (AN) จาก ADT — ชนิดข้อความและ patient class ที่รับ, สร้างผู้ป่วยจาก A01 หรือไม่, timeout ของ ORU</td></tr>
-            <tr><td>Non-DICOM</td><td>มือถือ (แกลเลอรี ขนาดรูป อายุ QR 5–60 นาที), ชนิด barcode / encoding, กติกาการจับคู่อัตโนมัติ, จำนวนหน้า PDF สูงสุดที่อ่าน barcode</td></tr>
+            <tr><td>Non-DICOM</td><td>มือถือ (แกลเลอรี ขนาดรูป อายุ QR 5–60 นาที, <a href="#set-system-mobile">จำกัดเฉพาะเครื่องที่ลงทะเบียน</a>), ชนิด barcode / encoding, กติกาการจับคู่อัตโนมัติ, จำนวนหน้า PDF สูงสุดที่อ่าน barcode</td></tr>
           </table>
         </div>
         <div class="warn"><p>ค่ามีผลกับทั้งระบบทันที — เปลี่ยนเฉพาะเมื่อเข้าใจผลกระทบ · key ที่แสดง “read-only” แก้จากหน้านี้ไม่ได้</p></div>
+
+        <h3 id="set-system-mobile">ค่าของอัปโหลดจากมือถือ และการจำกัดเครื่อง</h3>
+        <figure>
+          <img src="img/settings-system-mobile.webp" alt="System Settings ค้นคำว่า NON_DICOM_MOBILE" loading="lazy" />
+          <figcaption>ค้นคำว่า NON_DICOM_MOBILE — ค่าของหน้าอัปโหลดมือถือ (หมวด Non-DICOM)</figcaption>
+        </figure>
+        <p><code>NON_DICOM_MOBILE_REQUIRE_REGISTERED_DEVICE</code> (On / Off, ค่าเริ่มต้น <b>Off</b>)</p>
+        <ul>
+          <li><b>Off</b> — มือถือ / แท็บเล็ตทุกเครื่องอัปโหลดได้ตามเดิม (ยังลงทะเบียนและอนุมัติล่วงหน้าได้)</li>
+          <li><b>On</b> — เฉพาะเครื่องที่<a href="#set-mobile-devices">อนุมัติใน Mobile Devices</a> เท่านั้น มีผลทันที · ปุ่ม Mobile Upload (QR) บนคอมพิวเตอร์ยังกดได้ตามปกติ แต่เครื่องที่สแกนต้องอนุมัติแล้ว</li>
+        </ul>
+        <figure class="narrow">
+          <img src="img/settings-system-mobile-confirm.webp" alt="หน้าต่างยืนยันการเปิดการจำกัดเครื่อง" loading="lazy" />
+          <figcaption>เปิดสวิตช์แล้วกด Save ระบบถามยืนยันอีกครั้ง — กด “ยืนยันเปิด”</figcaption>
+        </figure>
 
         <h2 id="set-system-cache">Cache</h2>
         <figure>
@@ -1946,7 +2035,7 @@
         <div class="tip"><p>ใช้เมื่อแก้ข้อมูลหลัก (เช่น แผนก) โดยตรงในฐานข้อมูลแล้วตัวเลือกยังไม่เปลี่ยน — ล้างกลุ่มที่เกี่ยวข้อง เช่น <code>Department</code></p></div>
       </section>
 
-      <!-- ================================================================ 29 -->
+      <!-- ================================================================ 30 -->
       <section class="page" id="faq">
         <p class="crumb">ช่วยเหลือ</p>
         <h1>คำถามที่พบบ่อย</h1>
@@ -1994,6 +2083,8 @@
             <tr><td>ลบไฟล์ไปแล้ว ต้องการกู้คืน</td><td>Files › Search Non-Dicom › Deleted = Only → Restore (ภายใน 90 วัน)</td></tr>
             <tr><td>แชร์ไฟล์แล้วแผนกปลายทางยังไม่เห็น</td><td>แชร์ใน Bulk Upload มีผลหลังยืนยัน · ผู้ใช้ Own Only ไม่เห็นไฟล์ที่แชร์ · ไฟล์ที่ผูกการตรวจแล้วเห็นตามสิทธิ์ของการตรวจ</td></tr>
             <tr><td>QR มือถือใช้ไม่ได้</td><td>QR ใช้ได้ครั้งเดียวและหมดอายุ (ค่าเริ่ม 15 นาที) — กด “สร้าง QR ใหม่”</td></tr>
+            <tr><td>มือถือขึ้น “เครื่องนี้ยังไม่ได้ลงทะเบียน…” หรือ “รอผู้ดูแลระบบอนุมัติ”</td><td>โรงพยาบาลจำกัดเครื่อง — <a href="#mobile-device">ขอลงทะเบียน</a> แล้วแจ้งรหัสคำขอให้ผู้ดูแล</td></tr>
+            <tr><td>เครื่องที่เคยอนุมัติแล้วถูกให้ลงทะเบียนใหม่</td><td>เปลี่ยนเบราว์เซอร์ ใช้โหมดส่วนตัว ล้างข้อมูลเว็บไซต์ หรือผู้ดูแลลบรายการ — ลงทะเบียนใหม่ และให้ผู้ดูแลลบรายการเก่า</td></tr>
             <tr><td>หน้าสแกนบนมือถือเปิดกล้องสดไม่ได้</td><td>กล้องสดใช้ได้เฉพาะเว็บ https — ใช้ “ถ่ายรูป barcode” หรือพิมพ์ HN / AN แทน</td></tr>
             <tr><td>พิมพ์เลข accession ในหน้าสแกนแล้วไม่พบ</td><td>ตัวเลขล้วนถือเป็น HN / AN — ใส่ prefix ตาม Barcode Rules เช่น <code>ACC…</code></td></tr>
           </table>
@@ -2012,7 +2103,7 @@
         </div>
       </section>
     </main>
-    <footer class="doc-foot">Vantyx VNA · คู่มือการใช้งานหน้าเว็บ · ข้อมูล ณ 13 ตุลาคม 2569</footer>
+    <footer class="doc-foot">Vantyx VNA · คู่มือการใช้งานหน้าเว็บ · ข้อมูล ณ 30 พฤศจิกายน 2569</footer>
 
     <div class="lightbox" role="dialog" aria-label="ภาพขยาย"><img alt="" /><p></p></div>
     <script src="assets/app.js"></script>
